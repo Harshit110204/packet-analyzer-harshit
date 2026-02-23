@@ -13,7 +13,7 @@ This document explains **everything** about this project - from basic networking
 4. [File Structure](#4-file-structure)
 5. [The Journey of a Packet (Simple Version)](#5-the-journey-of-a-packet-simple-version)
 6. [The Journey of a Packet (Multi-threaded Version)](#6-the-journey-of-a-packet-multi-threaded-version)
-7. [Deep Dive: Each Component](#7-deep-dive-each-component)
+7. [Deep Dive: Each Component](#7-deep-dive-each-component)git init
 8. [How SNI Extraction Works](#8-how-sni-extraction-works)
 9. [How Blocking Works](#9-how-blocking-works)
 10. [Building and Running](#10-building-and-running)
